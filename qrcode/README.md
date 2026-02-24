@@ -2,24 +2,26 @@
   Engine Qrcode
 </h1>
 
+> Gunakan argument untuk generate QeCode jadi , bahasa lain cukup panggil executable nya dan tambahka parameter aja
+
 ### Format Input
 
-- Type :
-  1. `img` : untuk generate Image Qrcode
-  2. `ascii` : untuk generate ascii Qrcode
-- Default :
-  1. `-format` : boleh kosong tapi default nya 'webp'
+- type : pilih salah 1 type apakah **img** atau **ascii**
+- input : masukan text atau url , link untuk di generate qrcode
+- path : lokasi qrcode file di save
+- format : format jika memilih yang img ( default webp)
+- name : nama file jika memilih img
 
 ```bash
 # untuk img
-qrcode -input=<input> -path=<path> -format=<format> -type=<type>
+qrcode -input=<input> -path=<path> -format=<format> -type=<type> -name=<name-file>
 
 # untuk ascii
 qrcode -input=<input> -path=<path> -type=<type>
 
-# jika ada spasi , gunakan tandan backtick
-# example
-qrcode -input="ini link atau apalah" -path='/lokasi/save/file.extensi' -format='png'
+# jika ada spasi , gunakan tandan petik 2 atau 1
+# example akan menghasilkan file qrcode.png di lokasi '/lokasi/save/'
+cargo run --  -input="ini link atau apalah" -path='/home/dar05/developer/web-Qrcode/qrcode/' -name="qrcode" -format='png' -type="img"
 ```
 
 ### Target

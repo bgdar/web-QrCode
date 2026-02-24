@@ -1,6 +1,6 @@
 use std::{
     collections::HashMap,
-    env::{self, args},
+    env::{self},
 };
 
 use image::ImageFormat;
@@ -14,6 +14,7 @@ pub fn get_arguments() -> Vec<String> {
 pub fn get_argument_key_value() -> HashMap<String, String> {
     let args: Vec<String> = env::args().collect();
     let mut map = HashMap::new();
+    // iter , memisahkan args => [key,value],[key,value],...
     for arg in args[1..].iter() {
         let mut split = arg.split('=');
         let key = split.next().unwrap();

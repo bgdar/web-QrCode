@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: url("/img/code.webp") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+/* overlay agar teks tetap jelas */
+.overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.center-box {
+  text-align: center;
+  max-width: 500px;
+  padding: 40px;
+  background: rgba(17, 24, 39, 0.85);
+  border-radius: 16px;
+  backdrop-filter: blur(6px);
+}
+
+.center-box h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.center-box p {
+  color: #9ca3af;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 12px 22px;
+  background: #3b82f6;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+.btn.secondary {
+  background: #374151;
+}
+
+.btn.secondary:hover {
+  background: #4b5563;
+}

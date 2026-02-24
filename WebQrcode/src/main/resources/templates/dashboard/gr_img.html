@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Generate QR Code</title>
+
+  <link th:href="@{/css/qr_img.css}" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Generate QR Code</h1>
+      <p>Masukkan teks atau URL yang ingin diubah menjadi QR Code.</p>
+
+      <form id="qrForm">
+        <label>Nama File :</label>
+        <input type="text" id="file_name" name="file_name" required />
+
+        <textarea name="value_qrcode" id="value_qrcode" placeholder="Masukkan teks atau URL..." required></textarea>
+
+        <div class="format-group">
+          <label>Format Image :</label>
+
+          <label class="radio">
+            <input type="radio" name="format" value="png" required />
+            PNG
+          </label>
+
+          <label class="radio">
+            <input type="radio" name="format" value="jpg" />
+            JPG
+          </label>
+
+          <label class="radio">
+            <input type="radio" name="format" value="webp" />
+            webp
+          </label>
+        </div>
+
+        <button type="submit">Generate QR Code</button>
+      </form>
+
+      <div id="status"></div>
+    </div>
+    <button id="download" type="button">Dowload</button>
+  </div>
+
+  <script src="/js/qr_img.js"></script>
+</body>
+
+</html>

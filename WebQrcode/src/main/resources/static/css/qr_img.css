@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  padding: 20px;
+}
+
+.card {
+  background: #111827;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.card h1 {
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.card p {
+  margin-bottom: 20px;
+  color: #9ca3af;
+}
+
+textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #374151;
+  background: #1f2937;
+  color: white;
+  resize: vertical;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #3b82f6;
+}
+
+.format-group {
+  margin-bottom: 20px;
+}
+
+.format-group label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.radio {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 15px;
+  color: #9ca3af;
+  cursor: pointer;
+}
+
+.radio input {
+  margin-right: 6px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+#status {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+/* btn  */
+button#download {
+  visibility: hidden; /* tombol tersembunyi tapi tetap occupy space */
+}
+
+button#download.show {
+  visibility: visible; /* tombol terlihat */
+}
